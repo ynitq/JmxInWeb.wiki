@@ -3,7 +3,6 @@
 
 可能很多高手早就知道了jmx是什么，jconsole是什么，不需要我一一解释，但这个项目存在的意义之一就是让新手也能参与，让新手们有个可实际动手的例子，更快的掌握java的编程技术。所以，我先从基础说起。
 
-- <a href="#user-content-所以我们有了这样的想法">如果了解JMX，点击这里看项目产生的原因</a>
 - [如果了解JMX，点击这里看项目产生的原因](#user-content-所以我们有了这样的想法)
 - [软件设计思路](https://github.com/ynitq/JmxInWeb/wiki/Software_Architecture_Description)
 
