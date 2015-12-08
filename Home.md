@@ -82,8 +82,8 @@
 
     ![MBean](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-mbean.jpg)
 
-<a id="look"></a>
-### 所以我们有了这样的想法
+
+### 所以我们有了这样的想法 <a id="look"></a>
 - 能否不要搞什么连接，直接嵌入原来的java项目中，多省事。
 - web界面多好! Ajax多好！平板也能访问多好！
 - 界面能否友好点，看看人家Bootstrap嘛。
