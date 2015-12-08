@@ -3,7 +3,7 @@
 
 可能很多高手早就知道了jmx是什么，jconsole是什么，不需要我一一解释，但这个项目存在的意义之一就是让新手也能参与，让新手们有个可实际动手的例子，更快的掌握java的编程技术。所以，我先从基础说起。
 
-**<a href="#look">如果了解JMX，点击这里直接跳过</a>**
+**<a href="#user-content-所以我们有了这样的想法">如果了解JMX，点击这里直接跳过</a>**
 
 ## 什么是JMX
 
@@ -83,7 +83,7 @@
     ![MBean](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-mbean.jpg)
 
 
-### 所以我们有了这样的想法 <a id="look"></a>
+### 所以我们有了这样的想法
 - 能否不要搞什么连接，直接嵌入原来的java项目中，多省事。
 - web界面多好! Ajax多好！平板也能访问多好！
 - 界面能否友好点，看看人家Bootstrap嘛。
