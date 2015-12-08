@@ -48,23 +48,23 @@
 
 1. 然后，我们在开命令行敲**jconsole**，我们就该看到如下的画面：
 
-    ![启动](img/jconsole-start.jpg)
+    ![启动](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-start.jpg)
 
     瞧，启动了，很明显，我们发现可以连接本地运行中的java程序，也可以连接远程服务器上的程序。连接本地就简单了，点击就好，但如果连接远程的呢？这个稍后再说，因为很麻烦，这个麻烦本来就是我们做本项目的原因。
 
 1. 随便选择一个本地java进程后，我们将看到这样的画面：
 
-    ![摘要](img/jconsole-summary.jpg)
+    ![摘要](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-summary.jpg)
 
     瞧，多精彩，我们看到了这个java程序当前的各类参数，内存使用、线程数等等。这工具调用了相关的MBean，并将结果以很友好的界面展现出来。
 
 1. 如果我点击标签栏中的“VM摘要”，我们还可以看到虚拟机、操作系统、硬件的信息
 
-    ![虚拟机](../img/jconsole-vm.jpg)
+    ![虚拟机](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-vm.jpg)
 
 1. 要看更加的精彩的部分，请点击标签栏的“线程”：
 
-    ![线程](img/jconsole-thread.jpg)
+    ![线程](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-thread.jpg)
 
     jconsole不但调用了线程相关MBean，让我妈看到每个线程当前运行到哪了，最难得的是居然有按钮可以**实时检测死锁**相关的MBean，这个功能对于高并发的项目实在是太重要的，死锁是没有办法通过测试用例检测出来的，只有运行时才会发生，如果没有这个工具，我们将难以定位发生死锁的地方。
 
@@ -80,7 +80,7 @@
 
 - 即使我们通过修改远程服务的url，连上我们自己的MBeanServer，那个操作界面简直就是惨不忍睹。
 
-    ![MBean](img/jconsole-mbean.jpg)
+    ![MBean](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-mbean.jpg)
 
 <a id="look"></a>
 ### 所以我们有了这样的想法
