@@ -9,6 +9,9 @@
 ## 这是个用于学习的项目
 本项目的目的是用尽量简单的方式做一个常用的工具出来，为java的初学者们提供一个学习和实践的机会。
 
+## 如何看效果？
+运行```com.ynitq.utils.jmxInWeb.TestJmxHttpServer```, 然后在浏览器中打开 ```http://localhost:8080/```
+
 很多java的初学者一开始就直接用Spring 、Struts等等框架，并不了解为什么要用这些框架，所以我们尽量用一些原始的手段来实现MVC的框架，让初学者们了解Web项目中MVC的原理。
 
 ## 什么是JMX
@@ -72,7 +75,7 @@
 
     ![线程](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-thread.jpg)
 
-    jconsole不但调用了线程相关MBean，让我妈看到每个线程当前运行到哪了，最难得的是居然有按钮可以**实时检测死锁**相关的MBean，这个功能对于高并发的项目实在是太重要的，死锁是没有办法通过测试用例检测出来的，只有运行时才会发生，如果没有这个工具，我们将难以定位发生死锁的地方。
+    jconsole不但调用了线程相关MBean，让我们看到每个线程当前运行到哪了，最难得的是居然有按钮可以**实时检测死锁**相关的MBean，这个功能对于高并发的项目实在是太重要的，死锁是没有办法通过测试用例检测出来的，只有运行时才会发生，如果没有这个工具，我们将难以定位发生死锁的地方。
 
 ## jcnsole的缺点
 
@@ -88,10 +91,13 @@
 
     ![MBean](https://raw.githubusercontent.com/wiki/ynitq/JmxInWeb/img/jconsole-mbean.jpg)
 
+## 代码规范
+- 请遵循google的代码规范
+- 请有良好的写测试用例的习惯，代码中有测试用例给各位参考
 
 ### 所以我们有了这样的想法
 - 能否不要搞什么连接，直接嵌入原来的java项目中，多省事。
 - web界面多好! Ajax多好！平板也能访问多好！
-- 界面能否友好点，看看人家Bootstrap嘛。
+- 界面能否好看点，看看人家Bootstrap嘛。
 
 所以，这个项目就产生了
